@@ -188,7 +188,7 @@
 <body>
 <header>
   <h1>🧠 ai-feed 인사이트</h1>
-  <span class="meta">업데이트: 2026-12-14</span>
+  <span class="meta">업데이트: 2026-12-15</span>
 </header>
 
 <div class="mirror-banner">📌 정적 미러 (빌드 시점 스냅샷) — 실시간: <a href="https://pm.mwco.io/feed">https://pm.mwco.io/feed</a></div>
@@ -2700,8 +2700,172 @@
   </div>
 </section>
 <h2 class="section-title">승인 대기</h2>
-<p class="count">승인 대기 321건</p>
+<p class="count">승인 대기 323건</p>
 <div class="grid">
+
+<div class="card" id="card-feed_91aa7ac6c7574ec79350c2ed816b8af3" data-id="feed_91aa7ac6c7574ec79350c2ed816b8af3">
+  <div class="card-header">
+    <span class="item-tag" title="feed_91aa7ac6c7574ec79350c2ed816b8af3">#91aa7ac6</span>
+    
+    
+    
+    
+    <span class="platform">Threads</span>
+    <span class="date">2026-12-14</span>
+    <span style="background:#fef9c3;color:#92400e;padding:2px 8px;border-radius:999px;font-size:12px">MED</span>
+    
+  </div>
+  <p class="summary">새 서버 구축 체크리스트(SSH 키 인증 전환, unattended-upgrades/fail2ban 설치, nginx+Certbot HTTPS)를 공유한 글에 대한 반응 모음. 댓글들은 보안 경력자의 기본 절차라는 점과, 22번 포트를 그대로 두고 fail2ban만 돌리는 방식 vs 포트 변경 방식의 트레이드오프를 논의함.</p>
+  <ul class="claims"><li>ssh-copy-id로 키를 넣고 비밀번호 로그인을 끄는 것이 SSH 보안 강화 절차다</li><li>unattended-upgrades와 fail2ban 설치가 서버 기본 보안 조치로 언급됨</li><li>nginx + Certbot으로 443 포트에 HTTPS를 적용하는 절차가 제시됨</li><li>원글 작성자는 22번 포트를 그대로 두고 fail2ban으로 방어하는 방식을 택함</li></ul>
+  
+  <div class="research">
+    <span class="badge-research">🔎 partially_confirmed</span> <span class="research-at">2026-12-14T16:53</span>
+    <p>Threads 원문(@doitai_1, 발행 19시간 전, 9.3K 조회) 직접 조회로 본문 텍스트가 요약과 일치함을 확인: root 비번 변경/업데이트 → sudo 유저 생성 → ssh-copy-id로 키 등록 후 비밀번호 로그인 차단 → ufw로 22번 포트만 열고 나머지 차단 → unattended-upgrades/fail2ban 설치 → nginx+Certbot으로 443/HTTPS. 각 보안 조치(SSH 키 인증 전환, fail2ban, unattended-upgrades, nginx+Certbot)는 웹 검색으로 찾은 다수의 공신력 있는 서버 하드닝 가이드(DigitalOcean, DEV Community, GitHub 가이드 등)에서 표준 절차로 일관되게 확인됨. 다만 댓글 섹션(22번 포트 유지 vs 변경 논쟁 등 2차 코멘트)은 Threads 로그인 벽에 막혀 직접 열람하지 못했고, &quot;22번 포트 그대로 두고 fail2ban&quot; 부분은 본문 자체(ufw 단계)와 일치해 확인됐으나 &quot;포트 변경도 대안&quot; 댓글은 원문 비교 없이 요약만 신뢰한 상태. 미끼성/후킹 패턴은 없음 — 순수 정보 공유 + 댓글토론 요약.</p>
+    <p class="research-source">출처: <a href="https://www.threads.com/share/BAYTROC2Hh" target="_blank" rel="noopener">doitai_1 Threads 게시물 — 새 서버 구축 체크리스트</a> (article)</p>
+    <ul><li>ssh-copy-id로 키를 넣고 비밀번호 로그인을 끄는 것이 SSH 보안 강화 절차다 · confirmed · <a href="https://www.digitalocean.com/community/tutorials/recommended-security-measures-to-protect-your-servers" target="_blank" rel="noopener">근거</a></li><li>unattended-upgrades와 fail2ban 설치가 서버 기본 보안 조치다 · unverified · 근거 없음</li><li>nginx + Certbot으로 443 포트 HTTPS 적용 · confirmed · <a href="https://github.com/m4rkw/linux-server-hardening-guide" target="_blank" rel="noopener">근거</a></li></ul>
+    
+    <p>적용성: already_have ·  — [제안 위치 무효] 이 서버 구축 체크리스트 아이템은 ai-feed의 기존 분류 파이프라인(models.py의 target_surfaces 필드 검증 + normalize_surfaces, analysis.py의 r</p>
+  </div>
+  <div class="surface-row">
+    <div class="surfaces"><span class="badge">🛠 ai-tools</span></div>
+    
+  <button type="button" class="btn-surface-edit" onclick="toggleSurfaceBox('feed_91aa7ac6c7574ec79350c2ed816b8af3')">✏️ surface</button>
+  <div class="surface-box" id="surface-box-feed_91aa7ac6c7574ec79350c2ed816b8af3" data-current="[&quot;ai-tools&quot;]" data-plans="{&quot;ai-tools&quot;: &quot;→ ai-trends.md 다이제스트 (첫 surface 기준 분류)&quot;, &quot;ai-business&quot;: &quot;→ ai-trends.md 다이제스트 (첫 surface 기준 분류)&quot;, &quot;local-ai&quot;: &quot;→ ai-trends.md 다이제스트 (첫 surface 기준 분류)&quot;, &quot;tutoring&quot;: &quot;→ ai-trends.md 다이제스트 (무료 강의·학습자료)&quot;, &quot;claude-code&quot;: &quot;→ learned-practices.md에 누적 (글로벌 CLAUDE.md 직접 수정 안 함)&quot;, &quot;prompt&quot;: &quot;→ ai-trends.md 다이제스트 (첫 surface 기준 분류)&quot;, &quot;project-docs-financial&quot;: &quot;→ ai-trends.md 다이제스트 (금융·투자)&quot;, &quot;project-docs-science&quot;: &quot;→ 프로젝트 설계 문서 반영 제안 생성 (과학·연구)&quot;, &quot;project-docs-others&quot;: &quot;→ 프로젝트 설계 문서 반영 제안 생성&quot;, &quot;alphabot-strategy&quot;: &quot;→ alphabot bridge DB 자동 저장 (다음 분석 사이클에 반영)&quot;}" style="display:none">
+    <div class="surface-chips"><button type="button" class="surface-chip selected" data-surface="ai-tools" onclick="toggleSurfaceChip(this)">🛠 ai-tools</button><button type="button" class="surface-chip" data-surface="ai-business" onclick="toggleSurfaceChip(this)">💼 ai-business</button><button type="button" class="surface-chip" data-surface="local-ai" onclick="toggleSurfaceChip(this)">💻 local-ai</button><button type="button" class="surface-chip" data-surface="tutoring" onclick="toggleSurfaceChip(this)">🎓 tutoring</button><button type="button" class="surface-chip" data-surface="claude-code" onclick="toggleSurfaceChip(this)">🤖 claude-code</button><button type="button" class="surface-chip" data-surface="prompt" onclick="toggleSurfaceChip(this)">✍️ prompt</button><button type="button" class="surface-chip" data-surface="project-docs-financial" onclick="toggleSurfaceChip(this)">💰 project-docs-financial</button><button type="button" class="surface-chip" data-surface="project-docs-science" onclick="toggleSurfaceChip(this)">🔬 project-docs-science</button><button type="button" class="surface-chip" data-surface="project-docs-others" onclick="toggleSurfaceChip(this)">📄 project-docs-others</button><button type="button" class="surface-chip" data-surface="alphabot-strategy" onclick="toggleSurfaceChip(this)">📈 alphabot-strategy</button></div>
+    <div class="surface-actions">
+      <button type="button" class="btn-surface-save" onclick="saveSurfaces('feed_91aa7ac6c7574ec79350c2ed816b8af3')">저장</button>
+      <button type="button" class="btn-surface-cancel" onclick="toggleSurfaceBox('feed_91aa7ac6c7574ec79350c2ed816b8af3')">취소</button>
+    </div>
+  </div>
+  </div>
+  <div class="tags"><span class="tag">#서버보안</span> <span class="tag">#SSH</span> <span class="tag">#fail2ban</span> <span class="tag">#nginx</span> <span class="tag">#Certbot</span> <span class="tag">#HTTPS</span> <span class="tag">#dotfiles</span></div>
+  <div class="apply-plan">승인 시 승인 시 → `~/agent_hub/hub/ai-trends.md` 다이제스트의 &#x27;🛠 AI 도구·모델 동향&#x27; 섹션에 반영.
+섹션은 target_surfaces의 첫 항목 기준이라, 이 라벨이 두 번째 이후면 다른 섹션에 실린다.</div>
+  
+  <div class="actions">
+    
+    <button class="btn-approve" onclick="toggleDelegateBox('feed_91aa7ac6c7574ec79350c2ed816b8af3')">✅ 승인</button>
+    <button class="btn-reject" onclick="decide('feed_91aa7ac6c7574ec79350c2ed816b8af3','skip')">❌ 스킵</button>
+    <button class="btn-debunk" onclick="decide('feed_91aa7ac6c7574ec79350c2ed816b8af3','debunk')">🚫 알고보니 별로</button>
+    
+      <button class="btn-secondary" onclick="decide('feed_91aa7ac6c7574ec79350c2ed816b8af3','reference')">📚 참고용</button>
+      <button class="btn-secondary" onclick="decide('feed_91aa7ac6c7574ec79350c2ed816b8af3','already')">✔ 이미 있음</button>
+
+    <button class="btn-comment" onclick="toggleCommentBox('feed_91aa7ac6c7574ec79350c2ed816b8af3')">💬 의견</button>
+
+    <a class="btn-ocr" href="https://github.com/wsungAhn/ai-feed/issues/new?title=ocr%3Afeed_91aa7ac6c7574ec79350c2ed816b8af3&labels=ai-feed-action&body=OCR+%EC%9A%94%EC%B2%AD%3A+feed_91aa7ac6c7574ec79350c2ed816b8af3" target="_blank" onclick="lockOcrButtons(); return true;">🔍 OCR 요구</a>
+    <a href="https://www.threads.com/share/BAYTROC2Hh" target="_blank" rel="noopener">🔗 원문</a>
+  </div>
+  
+  <div class="delegate-box" id="delegate-box-feed_91aa7ac6c7574ec79350c2ed816b8af3" style="display:none">
+    <div class="delegate-reference">적용 안내: 승인 시 → `~/agent_hub/hub/ai-trends.md` 다이제스트의 &#x27;🛠 AI 도구·모델 동향&#x27; 섹션에 반영.
+섹션은 target_surfaces의 첫 항목 기준이라, 이 라벨이 두 번째 이후면 다른 섹션에 실린다.
+
+원문 요약: 새 서버 구축 체크리스트(SSH 키 인증 전환, unattended-upgrades/fail2ban 설치, nginx+Certbot HTTPS)를 공유한 글에 대한 반응 모음. 댓글들은 보안 경력자의 기본 절차라는 점과, 22번 포트를 그대로 두고 fail2ban만 돌리는 방식 vs 포트 변경 방식의 트레이드오프를 논의함.</div>
+    <select id="delegate-project-feed_91aa7ac6c7574ec79350c2ed816b8af3" class="delegate-select">
+      <option value="">프로젝트 선택...</option>
+      
+    </select>
+    <textarea id="delegate-text-feed_91aa7ac6c7574ec79350c2ed816b8af3" class="comment-textarea"
+              placeholder="무엇을 해달라는 건지 직접 적어주세요..." rows="3"></textarea>
+    <div class="comment-actions">
+      <button class="btn-delegate-submit" onclick="submitDelegate('feed_91aa7ac6c7574ec79350c2ed816b8af3')">위임</button>
+      <button class="btn-comment-cancel" onclick="toggleDelegateBox('feed_91aa7ac6c7574ec79350c2ed816b8af3')">취소</button>
+    </div>
+  </div>
+  
+  <div class="comment-box" id="comment-box-feed_91aa7ac6c7574ec79350c2ed816b8af3" style="display:none">
+    <textarea id="comment-text-feed_91aa7ac6c7574ec79350c2ed816b8af3" class="comment-textarea"
+              placeholder="의견을 입력하세요..." rows="3"></textarea>
+    <div class="comment-actions">
+      <button class="btn-comment-submit" onclick="submitComment('feed_91aa7ac6c7574ec79350c2ed816b8af3')">제출</button>
+      <button class="btn-comment-cancel" onclick="toggleCommentBox('feed_91aa7ac6c7574ec79350c2ed816b8af3')">취소</button>
+    </div>
+  </div>
+  
+</div>
+
+<div class="card" id="card-feed_e89c2717e02b4a1cb731687db34ba5aa" data-id="feed_e89c2717e02b4a1cb731687db34ba5aa">
+  <div class="card-header">
+    <span class="item-tag" title="feed_e89c2717e02b4a1cb731687db34ba5aa">#e89c2717</span>
+    
+    
+    
+    
+    <span class="platform">Threads</span>
+    <span class="date">2026-12-14</span>
+    <span style="background:#fef9c3;color:#92400e;padding:2px 8px;border-radius:999px;font-size:12px">MED</span>
+    
+  </div>
+  <p class="summary">코딩 경험이 없는 스트리머 xQc가 AI(Claude Code, Codex, GPT-6.3 Astra)로 게임을 만드는 과정에서 전직 Claude Code/리액트 컴파일러 개발자 타리크와 로런 탄이 11가지 프롬프트 팁을 코칭했다. 모르는 용어를 AI에게 먼저 묻고, 참고 이미지로 지속 작업 모드를 돌리고, 재미있는 부분부터 만들고, 프로토타입을 여러 개 병렬로 만들고, 고친 내용을 스킬로 저장하라는 내용이 핵심이다. 함께 GPT-6.3 Astra와 Claude Opus 5.5/Model 7의 벤치마크 성능 비교도 다뤄졌다.</p>
+  <ul class="claims"><li>GPT-6.3 Astra는 Harvey 평가에서 17.5%를 기록해 6.2(15.0%)를 넘었다</li><li>GPT-6.3 Astra는 AA-Briefcase에서 Elo 1,755점으로 앤트로픽 외 모델 중 최고 점수를 기록했다</li><li>GPT-6.3 Astra의 NanoGPT 평가 훈련시간 단축률은 89.43%로 사람 최고기록 72.38%를 넘었다</li><li>Vals 종합 지수에서 GPT-6.3은 71.74%로 1위, 6.2는 8위였다</li></ul>
+  
+  <div class="research">
+    <span class="badge-research">🔎 unverified</span> <span class="research-at">2026-12-14T15:30</span>
+    <p></p>
+    <p class="research-source">출처: 미확인</p>
+    
+    
+    <p>적용성: new ·  — [제안 위치 무효] 제공된 repo_excerpts는 모두 ai-feed 파이프라인 내부 코드(analysis.py, models.py, conftest.py, test_analysis.py)로, target_sur</p>
+  </div>
+  <div class="surface-row">
+    <div class="surfaces"><span class="badge">✍️ prompt</span> <span class="badge">🛠 ai-tools</span></div>
+    
+  <button type="button" class="btn-surface-edit" onclick="toggleSurfaceBox('feed_e89c2717e02b4a1cb731687db34ba5aa')">✏️ surface</button>
+  <div class="surface-box" id="surface-box-feed_e89c2717e02b4a1cb731687db34ba5aa" data-current="[&quot;prompt&quot;, &quot;ai-tools&quot;]" data-plans="{&quot;ai-tools&quot;: &quot;→ ai-trends.md 다이제스트 (첫 surface 기준 분류)&quot;, &quot;ai-business&quot;: &quot;→ ai-trends.md 다이제스트 (첫 surface 기준 분류)&quot;, &quot;local-ai&quot;: &quot;→ ai-trends.md 다이제스트 (첫 surface 기준 분류)&quot;, &quot;tutoring&quot;: &quot;→ ai-trends.md 다이제스트 (무료 강의·학습자료)&quot;, &quot;claude-code&quot;: &quot;→ learned-practices.md에 누적 (글로벌 CLAUDE.md 직접 수정 안 함)&quot;, &quot;prompt&quot;: &quot;→ ai-trends.md 다이제스트 (첫 surface 기준 분류)&quot;, &quot;project-docs-financial&quot;: &quot;→ ai-trends.md 다이제스트 (금융·투자)&quot;, &quot;project-docs-science&quot;: &quot;→ 프로젝트 설계 문서 반영 제안 생성 (과학·연구)&quot;, &quot;project-docs-others&quot;: &quot;→ 프로젝트 설계 문서 반영 제안 생성&quot;, &quot;alphabot-strategy&quot;: &quot;→ alphabot bridge DB 자동 저장 (다음 분석 사이클에 반영)&quot;}" style="display:none">
+    <div class="surface-chips"><button type="button" class="surface-chip selected" data-surface="ai-tools" onclick="toggleSurfaceChip(this)">🛠 ai-tools</button><button type="button" class="surface-chip" data-surface="ai-business" onclick="toggleSurfaceChip(this)">💼 ai-business</button><button type="button" class="surface-chip" data-surface="local-ai" onclick="toggleSurfaceChip(this)">💻 local-ai</button><button type="button" class="surface-chip" data-surface="tutoring" onclick="toggleSurfaceChip(this)">🎓 tutoring</button><button type="button" class="surface-chip" data-surface="claude-code" onclick="toggleSurfaceChip(this)">🤖 claude-code</button><button type="button" class="surface-chip selected" data-surface="prompt" onclick="toggleSurfaceChip(this)">✍️ prompt</button><button type="button" class="surface-chip" data-surface="project-docs-financial" onclick="toggleSurfaceChip(this)">💰 project-docs-financial</button><button type="button" class="surface-chip" data-surface="project-docs-science" onclick="toggleSurfaceChip(this)">🔬 project-docs-science</button><button type="button" class="surface-chip" data-surface="project-docs-others" onclick="toggleSurfaceChip(this)">📄 project-docs-others</button><button type="button" class="surface-chip" data-surface="alphabot-strategy" onclick="toggleSurfaceChip(this)">📈 alphabot-strategy</button></div>
+    <div class="surface-actions">
+      <button type="button" class="btn-surface-save" onclick="saveSurfaces('feed_e89c2717e02b4a1cb731687db34ba5aa')">저장</button>
+      <button type="button" class="btn-surface-cancel" onclick="toggleSurfaceBox('feed_e89c2717e02b4a1cb731687db34ba5aa')">취소</button>
+    </div>
+  </div>
+  </div>
+  <div class="tags"><span class="tag">#바이브코딩</span> <span class="tag">#프롬프트엔지니어링</span> <span class="tag">#GPT-6.3Astra</span> <span class="tag">#ClaudeOpus5.5</span> <span class="tag">#xQc</span> <span class="tag">#게임개발</span> <span class="tag">#AI코딩도구</span> <span class="tag">#Cursor</span></div>
+  <div class="apply-plan">승인 시 승인 시 → `~/agent_hub/hub/ai-trends.md` 다이제스트의 &#x27;✍️ 프롬프트 패턴&#x27; 섹션에 반영.
+섹션은 target_surfaces의 첫 항목 기준이라, 이 라벨이 두 번째 이후면 다른 섹션에 실린다.</div>
+  
+  <div class="actions">
+    
+    <button class="btn-approve" onclick="toggleDelegateBox('feed_e89c2717e02b4a1cb731687db34ba5aa')">✅ 승인</button>
+    <button class="btn-reject" onclick="decide('feed_e89c2717e02b4a1cb731687db34ba5aa','skip')">❌ 스킵</button>
+    <button class="btn-debunk" onclick="decide('feed_e89c2717e02b4a1cb731687db34ba5aa','debunk')">🚫 알고보니 별로</button>
+    
+      <button class="btn-secondary" onclick="decide('feed_e89c2717e02b4a1cb731687db34ba5aa','reference')">📚 참고용</button>
+      <button class="btn-secondary" onclick="decide('feed_e89c2717e02b4a1cb731687db34ba5aa','already')">✔ 이미 있음</button>
+
+    <button class="btn-comment" onclick="toggleCommentBox('feed_e89c2717e02b4a1cb731687db34ba5aa')">💬 의견</button>
+
+    <a class="btn-ocr" href="https://github.com/wsungAhn/ai-feed/issues/new?title=ocr%3Afeed_e89c2717e02b4a1cb731687db34ba5aa&labels=ai-feed-action&body=OCR+%EC%9A%94%EC%B2%AD%3A+feed_e89c2717e02b4a1cb731687db34ba5aa" target="_blank" onclick="lockOcrButtons(); return true;">🔍 OCR 요구</a>
+    <a href="https://www.threads.com/share/BCS2RHmr3K" target="_blank" rel="noopener">🔗 원문</a>
+  </div>
+  
+  <div class="delegate-box" id="delegate-box-feed_e89c2717e02b4a1cb731687db34ba5aa" style="display:none">
+    <div class="delegate-reference">적용 안내: 승인 시 → `~/agent_hub/hub/ai-trends.md` 다이제스트의 &#x27;✍️ 프롬프트 패턴&#x27; 섹션에 반영.
+섹션은 target_surfaces의 첫 항목 기준이라, 이 라벨이 두 번째 이후면 다른 섹션에 실린다.
+
+원문 요약: 코딩 경험이 없는 스트리머 xQc가 AI(Claude Code, Codex, GPT-6.3 Astra)로 게임을 만드는 과정에서 전직 Claude Code/리액트 컴파일러 개발자 타리크와 로런 탄이 11가지 프롬프트 팁을 코칭했다. 모르는 용어를 AI에게 먼저 묻고, 참고 이미지로 지속 작업 모드를 돌리고, 재미있는 부분부터 만들고, 프로토타입을 여러 개 병렬로 만들고, 고친 내용을 스킬로 저장하라는 내용이 핵심이다. 함께 GPT-6.3 Astra와 Claude Opus 5.5/Model 7의 벤치마크 성능 비교도 다뤄졌다.</div>
+    <select id="delegate-project-feed_e89c2717e02b4a1cb731687db34ba5aa" class="delegate-select">
+      <option value="">프로젝트 선택...</option>
+      
+    </select>
+    <textarea id="delegate-text-feed_e89c2717e02b4a1cb731687db34ba5aa" class="comment-textarea"
+              placeholder="무엇을 해달라는 건지 직접 적어주세요..." rows="3"></textarea>
+    <div class="comment-actions">
+      <button class="btn-delegate-submit" onclick="submitDelegate('feed_e89c2717e02b4a1cb731687db34ba5aa')">위임</button>
+      <button class="btn-comment-cancel" onclick="toggleDelegateBox('feed_e89c2717e02b4a1cb731687db34ba5aa')">취소</button>
+    </div>
+  </div>
+  
+  <div class="comment-box" id="comment-box-feed_e89c2717e02b4a1cb731687db34ba5aa" style="display:none">
+    <textarea id="comment-text-feed_e89c2717e02b4a1cb731687db34ba5aa" class="comment-textarea"
+              placeholder="의견을 입력하세요..." rows="3"></textarea>
+    <div class="comment-actions">
+      <button class="btn-comment-submit" onclick="submitComment('feed_e89c2717e02b4a1cb731687db34ba5aa')">제출</button>
+      <button class="btn-comment-cancel" onclick="toggleCommentBox('feed_e89c2717e02b4a1cb731687db34ba5aa')">취소</button>
+    </div>
+  </div>
+  
+</div>
 
 <div class="card" id="card-feed_0849f939040e46cc96bd9773d4aa2206" data-id="feed_0849f939040e46cc96bd9773d4aa2206">
   <div class="card-header">
